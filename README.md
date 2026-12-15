@@ -6,4 +6,6 @@ Petit jeu pédagogique pour Android : on impose un vent et un cap, et il faut r�
 - Force du vent réglable (5 à 25 nœuds) ou aléatoire
 - Mise à jour automatique au lancement
 
+**Installer :** ouvrez sur votre téléphone Android le lien https://github.com/xertos3d/reglage-voile/raw/main/AuPres.apk puis installez le fichier.
+
 Gratuit et ouvert à tous. Le fichier `index.html` est la dernière version : l'app la télécharge si son numéro (`const VERSION=`) est plus élevé.
